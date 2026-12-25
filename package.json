@@ -1,0 +1,13 @@
+{
+  "name": "wardrobe",
+  "private": true,
+  "description": "Mobile-first wardrobe organiser with an AI stylist (Angular + Node.js)",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm start --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server",
+    "test": "npm test --prefix server"
+  }
+}
