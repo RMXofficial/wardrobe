@@ -1,0 +1,137 @@
+client/.editorconfig
+  s_5e10eaa7830148::t_1931dbcba0e4c6 1-17
+client/.gitignore
+  s_5e10eaa7830148::t_59dd0e261c05ce 1-44
+client/.prettierrc
+  s_5e10eaa7830148::t_25f08cb361a84b 1-12
+client/.vscode/extensions.json
+  s_5e10eaa7830148::t_a7aa1733906ce8 1-4
+client/.vscode/launch.json
+  s_5e10eaa7830148::t_84d7d34a84f667 1-20
+client/.vscode/tasks.json
+  s_5e10eaa7830148::t_b67e76b989e63d 1-42
+client/angular.json
+  s_5e10eaa7830148::t_490d2fc13ab180 1-102
+client/ngsw-config.json
+  s_5e10eaa7830148::t_f7acc269ecfa54 1-28
+client/package-lock.json
+  s_5e10eaa7830148::t_11dd22164bade0 1-6615
+client/package.json
+  s_5e10eaa7830148::t_eeee15a470d334 1-31
+client/proxy.conf.json
+  s_5e10eaa7830148::t_e5de832ff73fdb 1-4
+client/public/manifest.webmanifest
+  s_5e10eaa7830148::t_91cc0df5480c18 1-60
+client/src/app/api.ts
+  s_5e10eaa7830148::t_6c703a2a705602 1-271
+client/src/app/app.config.ts
+  s_5e10eaa7830148::t_85049012c4cca0 1-38
+client/src/app/app.routes.ts
+  s_5e10eaa7830148::t_d2cfed2025fb63 1-39
+client/src/app/app.ts
+  s_5e10eaa7830148::t_9a1766d62e1253 1-74
+client/src/app/pages/closet.ts
+  s_5e10eaa7830148::t_807ee8b7bba271 1-146
+client/src/app/pages/history.ts
+  s_5e10eaa7830148::t_eb272f52569704 1-118
+client/src/app/pages/item-detail.ts
+  s_5e10eaa7830148::t_7cd3b6a9f633d8 1-229
+client/src/app/pages/login.ts
+  s_5e10eaa7830148::t_eedc6f87c8c6ed 1-83
+client/src/app/pages/more.ts
+  s_5e10eaa7830148::t_ab343948493c9a 1-35
+client/src/app/pages/outfits.ts
+  s_5e10eaa7830148::t_b9455498ac841f 1-148
+client/src/app/pages/settings.ts
+  s_5e10eaa7830148::t_50f19d05d70be2 1-112
+client/src/app/pages/shop.ts
+  s_5e10eaa7830148::t_d52dc43bf692bd 1-217
+client/src/app/pages/stats.ts
+  s_5e10eaa7830148::t_c5078d86c57d22 1-117
+client/src/app/pages/today.ts
+  s_5e10eaa7830148::t_7de167a1f3d3ca 1-162
+client/src/app/pages/trip.ts
+  s_5e10eaa7830148::t_44cb75f8a8b2a1 1-106
+client/src/app/ui/ai-note.ts
+  s_5e10eaa7830148::t_bbcb71e38be722 1-17
+client/src/app/ui/city-search.ts
+  s_5e10eaa7830148::t_3b2768f2c4d4b9 1-90
+client/src/app/ui/outfit-card.ts
+  s_5e10eaa7830148::t_fbe3cbbb7cd76b 1-69
+client/src/app/ui/toast.ts
+  s_5e10eaa7830148::t_dd97f1af2bd577 1-13
+client/src/index.html
+  s_5e10eaa7830148::t_aa4b03f0ae54bb 1-23
+client/src/main.ts
+  s_5e10eaa7830148::t_773dab86cad95e 1-6
+client/src/styles.scss
+  s_5e10eaa7830148::t_b4bf6fa27be057 1-159
+client/tsconfig.app.json
+  s_5e10eaa7830148::t_843467a3f5d47e 1-14
+client/tsconfig.json
+  s_5e10eaa7830148::t_15b7fef583040f 1-28
+client/tsconfig.spec.json
+  s_5e10eaa7830148::t_983c90be796b92 1-14
+server/.env.example
+  s_5e10eaa7830148::t_0043012d9984d9 1-30
+server/.gitignore
+  s_5e10eaa7830148::t_af4792b3b80322 1-3
+server/package-lock.json
+  s_5e10eaa7830148::t_863b700edac674 1-1694
+server/package.json
+  s_5e10eaa7830148::t_fe5b7c01c8d372 1-19
+server/src/ai/anthropic.js
+  s_5e10eaa7830148::t_ecca29c28ac196 1-32
+server/src/ai/claudeCli.js
+  s_5e10eaa7830148::t_7e60f1575db913 1-44
+server/src/ai/colors.js
+  s_5e10eaa7830148::t_e81af045f7ba2e 1-83
+server/src/ai/llama.js
+  s_5e10eaa7830148::t_b2d7b7793df36e 1-43
+server/src/ai/prompts.js
+  s_5e10eaa7830148::t_8c6dfbbd2d3261 1-69
+server/src/ai/rules.js
+  s_5e10eaa7830148::t_f4611a6208d0f5 1-303
+server/src/ai/schemas.js
+  s_5e10eaa7830148::t_5486405544d810 1-67
+server/src/ai/stylist.js
+  s_5e10eaa7830148::t_7482bb88b6f88a 1-107
+server/src/auth.js
+  s_5e10eaa7830148::t_2561c22a9dc403 1-123
+server/src/config.js
+  s_5e10eaa7830148::t_57643483493094 1-40
+server/src/db.js
+  s_5e10eaa7830148::t_cbd3f05ef748dd 1-150
+server/src/images.js
+  s_5e10eaa7830148::t_22ed790eb32fff 1-53
+server/src/index.js
+  s_5e10eaa7830148::t_bb16d150f6b4ce 1-48
+server/src/routes/advice.js
+  s_5e10eaa7830148::t_731097a385fc33 1-140
+server/src/routes/items.js
+  s_5e10eaa7830148::t_b29feff59b095b 1-122
+server/src/routes/outfits.js
+  s_5e10eaa7830148::t_44e8bb07adbc48 1-83
+server/src/weather.js
+  s_5e10eaa7830148::t_4573ab59fb81c5 1-60
+server/test/rules.test.js
+  s_5e10eaa7830148::t_48345a854bf235 1-77
+server/test/stylist.test.js
+  s_5e10eaa7830148::t_9504b9275b050d 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2c0b8d18665b934ab92ca06096b0f3e136e286c5",
+  "prompts": {},
+  "sessions": {
+    "s_5e10eaa7830148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0dcc83e-13b2-41e0-b596-131e61667cc2",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
