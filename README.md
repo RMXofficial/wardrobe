@@ -1,5 +1,7 @@
 # Wardrobe: an AI stylist for your own clothes
 
+[![CI](https://github.com/RMXofficial/wardrobe/actions/workflows/ci.yml/badge.svg)](https://github.com/RMXofficial/wardrobe/actions/workflows/ci.yml)
+
 > **Note:** a personal portfolio project, not a commercial product. The screenshots use demo data.
 
 A mobile-first web app. You photograph your clothes, and it organises them, suggests outfits for the weather and occasion, advises what to buy or skip, and packs a capsule for a trip. It works without any AI key thanks to a built-in rules engine, and can use Claude or a Llama model when configured.
@@ -67,7 +69,7 @@ cp server/.env.example server/.env
 For development with live reload, run `npm run dev:server` and `npm run dev:client`, then open http://localhost:4200.
 
 ```bash
-npm test        # server tests: rules engine and AI fallback
+npm test        # server tests: rules engine and AI fallback (run npm run setup first)
 ```
 
 ## Design decisions
@@ -76,7 +78,7 @@ npm test        # server tests: rules engine and AI fallback
 - **Model output is not trusted.** Responses are parsed against Zod schemas, unknown item IDs are filtered out, and missing shoes or outerwear are added to suggested outfits.
 - **Few moving parts.** SQLite and a data folder, with one Node process serving both the API and the built client.
 - **Privacy by ownership.** Every query is scoped to the signed-in user and photos are served only to their owner.
-- **Basic account security.** scrypt password hashes, hashed session tokens in httpOnly cookies, and throttling of failed attempts.
+- **Basic account security.** scrypt password hashes, hashed session tokens in httpOnly cookies, and throttling of failed sign-in and sign-up attempts.
 - **Uploads stay responsive.** Items appear immediately and AI tagging runs in a background queue.
 
 ## Limitations
@@ -86,7 +88,7 @@ npm test        # server tests: rules engine and AI fallback
 - Sign-up is open by default and AI requests are not rate limited. With a paid API key on a public server, set `REGISTRATION=closed` after creating your accounts.
 - The server listens on all interfaces by default (handy for testing on a phone). Set `HOST=127.0.0.1` to restrict it, and use HTTPS behind a reverse proxy in production.
 - Input validation is incomplete on some endpoints (for example wishlist updates and weather coordinates).
-- Tests do not cover the HTTP routes or the client.
+- Tests do not cover the HTTP routes or the client; CI only smoke-tests that the server starts and serves the built app.
 - Photo colour detection assumes the garment is centred against a contrasting background.
 - The `claude-cli` provider is for local experiments only.
 
